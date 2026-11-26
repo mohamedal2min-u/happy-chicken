@@ -1,1 +1,8 @@
-<resources><string name="app_name">المدجنة</string></resources>
+<resources>
+    <string name="app_name">المدجنة</string>
+    <string name="offline_title">لا يوجد اتصال بالإنترنت</string>
+    <string name="offline_body">تأكد من الاتصال ثم اضغط إعادة المحاولة. بياناتك محفوظة على الخادم.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="choose_file">اختر صورة الفاتورة</string>
+    <string name="downloading">جارٍ تنزيل الملف…</string>
+</resources>
